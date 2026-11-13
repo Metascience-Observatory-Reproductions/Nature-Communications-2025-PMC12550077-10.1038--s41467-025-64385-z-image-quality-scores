@@ -1,0 +1,2 @@
+1 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1038--s41467-025-64385-z/PMC12550077-image-quality-scores/screen/out_figure_s1 with 1 workers (GPU) (deep)
+[   14.9s] 1/1 clean=1
