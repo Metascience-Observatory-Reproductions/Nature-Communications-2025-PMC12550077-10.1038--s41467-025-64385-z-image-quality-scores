@@ -1,2 +1,2 @@
-1 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1038--s41467-025-64385-z/NatCommun-2025-PMC12550077-10.1038--s41467-025-64385-z-image-quality-scores/screen/out_table3_piqe_not_generated_cells with 1 workers (GPU)
+1 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1038--s41467-025-64385-z/Nature-Communications-2025-PMC12550077-10.1038--s41467-025-64385-z-image-quality-scores/screen/out_table3_piqe_not_generated_cells with 1 workers (GPU)
 [   74.4s] 1/1 clean=1
