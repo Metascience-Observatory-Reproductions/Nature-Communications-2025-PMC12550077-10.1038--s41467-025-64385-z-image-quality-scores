@@ -11,6 +11,10 @@
 
 Truong N. C. D., Bangalore Yogananda C. G., Wagner B. C., Holcomb J. M., Reddy D. D., Saadat N., Bowerman J., Hatanpaa K. J., Patel T. R., Fei B., Lee M. D., Jain R., Bruce R. J., Madhuranthakam A. J., Pinho M. C., Maldjian J. A. "Categorical and phenotypic image synthetic learning as an alternative to federated learning." *Nature Communications* 2025; 16: 9384. [doi:10.1038/s41467-025-64385-z](https://doi.org/10.1038/s41467-025-64385-z) · [Europe PMC](https://europepmc.org/article/PMC/PMC12550077).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table and dataset
 
 The paper trains latent diffusion models to generate synthetic brain MRI. Table 3 compares real and synthetic images with two no-reference image-quality metrics. Its caption reads "Comparison of image quality between real and synthetic samples using no-reference image quality assessment metrics: Blind/Referenceless Image Spatial Quality Evaluator (Brisque) and Perception-based Image Quality Evaluator (PIQE)". The Results text says: "We computed these metrics on 300 synthetic and 300 real samples for each dataset and MRI sequence." The table gives one mean per dataset (TCGA, UTSW, EGD), real or synthetic, and sequence (T1, T1C, T2, FLAIR), for each metric. Its note says "Source data are provided as a Source Data file."
@@ -170,7 +174,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This research was supported by the NIH/NCI R01CA260705 (J.A.M.)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
